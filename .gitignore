@@ -1,0 +1,31 @@
+# Python / uv
+*.egg-info/
+__pycache__/
+*.py[cod]
+build/
+dist/
+.venv/
+.python-version.local
+
+# ツールキャッシュ
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+node_modules/
+
+# データ・成果物（README とサンプル notebook のみ追跡する）
+inputs/*
+!inputs/README.md
+outputs/*
+!outputs/README.md
+notebooks/*
+!notebooks/README.md
+!notebooks/check_gpu.ipynb
+uithub_output_*.log
+
+# 秘密情報・ローカル設定
+.env
+.claude/settings.local.json
+CLAUDE.local.md
+.codex/
